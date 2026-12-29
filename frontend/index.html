@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nexora placement preparation workspace">
+    <title>Nexora | Placement Workspace</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="shell">
+        <aside class="sidebar">
+            <a class="brand" href="#" aria-label="Nexora home"><b aria-hidden="true"></b></a><small
+                class="side-label">WORKSPACE</small>
+            <nav><a class="active" href="#overview">▦ &nbsp; Overview</a><a href="#dsa">⌘ &nbsp; DSA Tracker</a><a
+                    href="#aptitude">◈ &nbsp; Aptitude Practice</a><a href="#interview">◎ &nbsp; Interview Prep</a>
+            </nav>
+            <div class="side-bottom">
+                <div class="tip"><b>✦ Stay consistent.</b>
+                    <p>Small daily progress compounds into big results.</p>
+                </div>
+                <div class="profile"><span>MS</span>
+                    <div><b>My workspace</b><small>Student account</small></div>
+                </div>
+            </div>
+        </aside>
+        <main class="main">
+            <header>
+                <div><small class="eyebrow">YOUR PLACEMENT WORKSPACE</small>
+                    <h1 id="greeting">Your career, in progress.</h1>
+                </div>
+                <div class="header-actions"><span id="today"></span><button id="theme"
+                        aria-label="Toggle theme">◐</button></div>
+            </header>
+            <section class="hero" id="overview">
+                <div class="hero-copy"><small>YOUR PLACEMENT COMMAND CENTER</small>
+                    <h2>Build skills.<br><em>Build your future.</em></h2>
+                    <p>Turn your placement goals into focused daily action. Track your practice, build confidence and
+                        keep moving forward.</p><a href="#dsa">Continue preparation <b>→</b></a>
+                </div>
+                <div class="orb"><span aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M24 4L29.2 18.8L44 24L29.2 29.2L24 44L18.8 29.2L4 24L18.8 18.8L24 4Z"
+                                stroke="white" stroke-width="2.6" stroke-linejoin="round" />
+                            <circle cx="24" cy="24" r="4" fill="white" />
+                        </svg></span></div>
+            </section>
+            <section class="stats">
+                <article><small>DSA completed</small><strong id="completed">0</strong>
+                    <p id="total">0 total tasks</p>
+                </article>
+                <article><small>Completion rate</small><strong id="rate">0%</strong>
+                    <p>Based on tracked tasks</p>
+                </article>
+                <article><small>Aptitude score</small><strong id="score">—</strong>
+                    <p>Best score this session</p>
+                </article>
+                <article><small>Interview readiness</small><strong id="ready">0/5</strong>
+                    <p>Preparation checkpoints</p>
+                </article>
+            </section>
+            <div class="columns">
+                <section class="panel" id="dsa">
+                    <div class="panel-head">
+                        <div><small class="eyebrow">PRACTICE CONSISTENTLY</small>
+                            <h3>DSA task tracker</h3>
+                        </div><button class="linkbtn" id="reset">Reset sample tasks</button>
+                    </div>
+                    <form id="taskForm"><input id="taskInput" placeholder="Add a problem (e.g. Valid Parentheses)"
+                            maxlength="90" required><select id="difficulty">
+                            <option>Easy</option>
+                            <option>Medium</option>
+                            <option>Hard</option>
+                        </select><button class="add">Add task +</button></form>
+                    <div id="tasks" class="task-list"></div>
+                </section>
+                <section class="panel quiz" id="aptitude">
+                    <div class="panel-head">
+                        <div><small class="eyebrow">QUICK KNOWLEDGE CHECK</small>
+                            <h3>Aptitude warm-up</h3>
+                        </div><small id="qcount">01 / 05</small>
+                    </div><label>NUMERICAL ABILITY</label>
+                    <h4 id="question"></h4>
+                    <div id="answers" class="answers"></div>
+                    <div class="quiz-foot"><span id="feedback">Choose an answer to check yourself.</span><button
+                            id="next" disabled>Next →</button></div>
+                </section>
+            </div>
+            <section class="panel interview" id="interview">
+                <div class="panel-head">
+                    <div><small class="eyebrow">GET READY TO COMMUNICATE</small>
+                        <h3>Interview preparation checklist</h3>
+                    </div><span id="progress">0% complete</span>
+                </div>
+                <div id="checks" class="checks"></div>
+            </section>
+            <footer>Nexora · Your preparation journey starts with one focused session.</footer>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
